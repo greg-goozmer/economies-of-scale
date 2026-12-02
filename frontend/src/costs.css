@@ -611,6 +611,7 @@ body { font-family: "YS Text", Arial, sans-serif; line-height: normal; color: va
 .cost-offline { height: 24px; line-height: 12px; }
 .cost-content:has(> .cost-offline) .feed-screen { height: 616px; min-height: 616px; }
 /* ЛР7: 2 колонки до 768px, 3 от 768px, 4 от 1100px. */
+#root { width: 100%; display: flex; justify-content: center; }
 html, body { min-width: 320px; }
 body { padding: 0; }
 .cost-shell { width: 100%; max-width: 1200px; height: 100dvh; flex: 1 1 auto; }
