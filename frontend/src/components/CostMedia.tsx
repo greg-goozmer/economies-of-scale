@@ -1,7 +1,8 @@
 import { useState } from 'react';
+import { costAsset } from '../costsEnvironment';
 
-export const DEFAULT_COST_IMAGE = '/media/default_cost.png';
-export const DEFAULT_COST_VIDEO = '/media/default_cost.mp4';
+export const DEFAULT_COST_IMAGE = costAsset('/media/default_cost.png');
+export const DEFAULT_COST_VIDEO = costAsset('/media/default_cost.mp4');
 
 export function CostImage({ url, name }: { url: string; name: string }) {
   const [failed, setFailed] = useState(false);

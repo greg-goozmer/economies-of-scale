@@ -6,6 +6,7 @@ import { CostTilesPage } from './pages/CostTilesPage';
 import { CostLoginPage } from './pages/CostLoginPage';
 import { CostDraftPage } from './pages/CostDraftPage';
 import { clearCostError, useCostsDispatch, useCostsSelector } from './store/costsStore';
+import { COSTS_DEMO } from './costsEnvironment';
 
 export default function App() {
   const dispatch = useCostsDispatch();
@@ -15,7 +16,7 @@ export default function App() {
     <fieldset className="cost-app-controls" disabled={busy}>
       <main className="cost-content">
         {error && <Alert variant="danger" dismissible onClose={() => dispatch(clearCostError())}>{error}</Alert>}
-        {mock && <p className="cost-offline" role="status">Сервер недоступен · демонстрационные данные</p>}
+        {(mock || COSTS_DEMO) && <p className="cost-offline" role="status">{COSTS_DEMO ? 'Демонстрация · локальные данные' : 'Сервер недоступен · демонстрационные данные'}</p>}
         <Routes>
           <Route path="/" element={<Navigate to="/costs" replace />} />
           <Route path="/costs" element={<CostTilesPage />} />

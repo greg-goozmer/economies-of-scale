@@ -1,4 +1,10 @@
-# Масштаб — ЛР6 Redux Toolkit и Axios
+# Масштаб — ЛР7 PWA, адаптивность и HTTPS
+
+[Открыть демо Pages](https://greg-goozmer.github.io/economies-of-scale-frontend/) · [Репозиторий фронтенда](https://github.com/greg-goozmer/economies-of-scale-frontend/tree/codex/costs-pwa).
+
+Ветка `codex/costs-pwa`: адаптивность 320–1200px, PWA с автономным кешем статики/видео, демо Pages только с mock, HTTPS Node.js reverse proxy к FastAPI и MinIO. [Запуск и 17 пунктов показа](frontend/docs/lab7_show.md). Общий файл StarUML `docs/costs_database.mdj` дополнен диаграммой развертывания; [SVG](docs/costs_deployment.svg).
+
+## ЛР6 Redux Toolkit и Axios
 
 Ветка `codex/redux` содержит интерфейс гостя и создателя издержек с подключением к FastAPI, cookie-сессиями, Redux Toolkit, сгенерированным Axios-клиентом и прокси API/MinIO.
 

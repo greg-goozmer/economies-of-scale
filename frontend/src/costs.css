@@ -610,3 +610,43 @@ body { font-family: "YS Text", Arial, sans-serif; line-height: normal; color: va
 .cost-content > .alert { font-size: 12px; margin: 6px; }
 .cost-offline { height: 24px; line-height: 12px; }
 .cost-content:has(> .cost-offline) .feed-screen { height: 616px; min-height: 616px; }
+/* ЛР7: 2 колонки до 768px, 3 от 768px, 4 от 1100px. */
+html, body { min-width: 320px; }
+body { padding: 0; }
+.cost-shell { width: 100%; max-width: 1200px; height: 100dvh; flex: 1 1 auto; }
+.cost-app-controls { display: flex; flex-direction: column; height: 100%; }
+.cost-content { width: 100%; flex: 1; height: auto; min-height: 0; overflow-y: auto; }
+.tiles-screen, .draft-screen, .feed-screen { width: 100%; min-height: 100%; }
+.cost-tabbar { flex: 0 0 auto; width: 100%; height: calc(64px + env(safe-area-inset-bottom)); padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+.cost-tabbar .nav-link { min-height: 44px; }
+.cost-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.cost-grid > div { min-width: 0; }
+.cost-card { width: 100%; min-height: 174px; }
+.cost-card img { height: 108px; }
+.cost-card__body h2 { overflow-wrap: anywhere; }
+.cost-filter { max-width: 600px; }
+.feed-screen, .cost-content:has(> .cost-offline) .feed-screen { height: 100%; min-height: 420px; }
+.cost-content:has(> .cost-offline) .feed-screen { height: calc(100% - 32px); }
+.feed-video { width: 100%; height: 100%; background-image: none; }
+.feed-copy { left: 16px; }
+.cost-offline { height: auto; min-height: 32px; line-height: 20px; }
+.cost-form-screen { max-width: 640px; margin: auto; }
+.cost-form-screen .form-control, .cost-form-screen .form-select { font-size: 16px; min-height: 44px; }
+.cost-primary.btn, .cost-text-button.btn, .cost-filter > button { min-height: 44px; }
+@media (min-width: 768px) {
+  .cost-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .cost-card { min-height: 224px; }
+  .cost-card img { height: 152px; }
+  .cost-card__body h2 { font-size: 15px; line-height: 20px; }
+  .cost-card__meta { font-size: 12px; }
+  .feed-screen { max-width: 600px; margin: auto; }
+  .cost-content:has(.feed-screen) { background: #111; }
+}
+@media (min-width: 1100px) {
+  .cost-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .cost-card img { height: 168px; }
+}
+@media (max-width: 359px) {
+  .parameter-panel { width: 190px; right: 56px; padding: 10px; }
+  .cost-grid { gap: 8px; }
+}

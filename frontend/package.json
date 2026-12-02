@@ -1,15 +1,18 @@
 {
   "name": "scale-costs-frontend",
   "private": true,
-  "version": "6.0.0",
+  "version": "7.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/build-costs-pwa.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "generate-api": "node scripts/generate-costs-api.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "build:pages": "tsc -b && vite build --mode pages && node scripts/build-costs-pwa.mjs",
+    "dev:https": "node scripts/costs-https.mjs",
+    "deploy": "npm run build:pages && node scripts/deploy-costs-pages.mjs"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.14.0",
@@ -26,6 +29,7 @@
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.0",
     "@testing-library/user-event": "14.6.1",
+    "@types/node": "^22.20.7",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
     "@vitejs/plugin-react": "5.0.4",

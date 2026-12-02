@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1060" viewBox="0 0 1450 1060"><rect width="1450" height="1060" fill="white"/><g font-family="Arial" fill="#111" font-size="17">
+<text x="725" y="32" text-anchor="middle" font-size="25" font-weight="bold">Масштаб — развертывание ЛР7</text>
+<rect x="30" y="70" width="390" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="45" y="102" font-weight="bold">Телефон / компьютер</text>
+<text x="45" y="145">React + Redux Toolkit + Axios</text>
+<text x="45" y="176">PWA: manifest, service worker, Cache API</text>
+<text x="45" y="207">Гость / создатель издержек</text>
+<rect x="520" y="70" width="440" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="535" y="102" font-weight="bold">GitHub Pages · HTTPS :443</text>
+<text x="535" y="145">Статические HTML, CSS, JS, фото, видео</text>
+<text x="535" y="176">React PWA · только COSTS_MOCK</text>
+<text x="535" y="207">/economies-of-scale-frontend/</text>
+<rect x="30" y="440" width="390" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="45" y="472" font-weight="bold">Ноутбук · Node.js / Vite :3443</text>
+<text x="45" y="515">TLS: сертификат DNS localhost + LAN IP</text>
+<text x="45" y="546">React SPA и обратный прокси</text>
+<text x="45" y="577">/api → :8000 · /s3 → :9000</text>
+<rect x="520" y="440" width="440" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="535" y="472" font-weight="bold">Ноутбук · FastAPI :8000</text>
+<text x="535" y="515">Домен /api/costs · 7 методов</text>
+<text x="535" y="546">Домен /api/users · вход / выход / регистрация</text>
+<text x="535" y="577">SQLAlchemy ORM · проверка cookie-сессии</text>
+<rect x="1030" y="70" width="390" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="1045" y="102" font-weight="bold">Docker · PostgreSQL :15432</text>
+<text x="1045" y="145">users · costs · cost_likes</text>
+<text x="1045" y="176">Пользователи, издержки и лайки</text>
+<rect x="1030" y="440" width="390" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="1045" y="472" font-weight="bold">Docker · Redis :16379</text>
+<text x="1045" y="515">cost_session:SHA256(token) → user_id</text>
+<text x="1045" y="546">Срок сессии TTL 3600 секунд</text>
+<rect x="520" y="810" width="440" height="200" rx="8" fill="#f4f4f4" stroke="#111"/>
+<text x="535" y="842" font-weight="bold">Docker · MinIO S3 :9000</text>
+<text x="535" y="885">Бакет costs</text>
+<text x="535" y="916">Изображения PNG · видео MP4</text>
+<polyline points="420,155 520,155" fill="none" stroke="#111" stroke-width="2"/>
+<text x="425" y="115" font-size="10">HTTPS :443</text>
+<text x="425" y="135" font-size="10">статика / PWA</text>
+<polyline points="225,310 225,440" fill="none" stroke="#111" stroke-width="2"/>
+<text x="35" y="390" font-size="10">HTTPS :3443</text>
+<text x="35" y="410" font-size="10">LAN Wi-Fi</text>
+<polyline points="420,540 520,540" fill="none" stroke="#111" stroke-width="2"/>
+<text x="425" y="490" font-size="10">HTTP :8000</text>
+<text x="425" y="510" font-size="10">/api</text>
+<text x="425" y="530" font-size="10">JSON / multipart</text>
+<polyline points="960,490 995,490 995,190 1030,190" fill="none" stroke="#111" stroke-width="2"/>
+<text x="1040" y="360" font-size="10">PostgreSQL / TCP :15432</text>
+<polyline points="960,580 1030,580" fill="none" stroke="#111" stroke-width="2"/>
+<text x="1040" y="705" font-size="10">RESP / TCP :16379</text>
+<polyline points="850,660 850,810" fill="none" stroke="#111" stroke-width="2"/>
+<text x="855" y="755" font-size="10">S3 / HTTP :9000</text>
+<text x="855" y="775" font-size="10">загрузка файлов</text>
+<polyline points="225,660 225,910 520,910" fill="none" stroke="#111" stroke-width="2"/>
+<text x="35" y="855" font-size="10">HTTP :9000</text>
+<text x="35" y="875" font-size="10">/s3/costs/*</text>
+</g></svg>

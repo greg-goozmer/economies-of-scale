@@ -1,5 +1,11 @@
 # Масштаб — интерфейс издержек
 
+**[Демо GitHub Pages](https://greg-goozmer.github.io/economies-of-scale-frontend/)** · [Бэкенд ЛР7](https://github.com/greg-goozmer/economies-of-scale/tree/codex/costs-pwa) · [Фронтенд ЛР7](https://github.com/greg-goozmer/economies-of-scale-frontend/tree/codex/costs-pwa).
+
+ЛР7: адаптивный каталог (2 / 3 / 4 колонки), лента и формы, установка PWA, кеширование статики и видео для автономного просмотра. Pages всегда использует mock и не обращается к API. Для полного интерфейса с ноутбука и телефона: `powershell -ExecutionPolicy Bypass -File scripts/setup-costs-https.ps1`, затем `npm run dev:https`. Бэкенд и Docker запускаются как описано ниже. HTTPS доступен по IP ноутбука на порту 3443; сертификат CA нужно установить на клиенте.
+
+`npm run build:pages` — сборка демо; `npm run deploy` — публикация только сгенерированного `dist` в отдельную ветку `gh-pages`. Для локального просмотра: `npx vite preview --mode pages --port 4174`. [Порядок ровно 17 скриншотов, сертификаты и теория](docs/lab7_show.md). Диаграмма развертывания добавлена в общий `docs/costs_database.mdj`, экспорт — `docs/costs_deployment.svg`.
+
 ЛР6. React, TypeScript, Redux Toolkit, redux-thunk, Axios, React-Bootstrap и Vite.
 
 - [Бэкенд](https://github.com/greg-goozmer/economies-of-scale/tree/codex/redux)

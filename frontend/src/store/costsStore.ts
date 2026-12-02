@@ -4,6 +4,7 @@ import axios from 'axios';
 import { costsApi, costError } from '../api/costsClient';
 import type { BodyCreateCost, CostPublish, CostRead, UserRead } from '../api/generated/CostsApi';
 import { COSTS_MOCK, filterCosts } from '../modules/costsMock';
+import { COSTS_DEMO } from '../costsEnvironment';
 
 export interface CostsState {
   user: UserRead | null;
@@ -35,8 +36,10 @@ export const mockCost = (cost: (typeof COSTS_MOCK)[number]): CostRead => ({
 });
 
 function offlineForGuest(error: unknown, user: UserRead | null) {
-  return !user && axios.isAxiosError(error) && !axios.isCancel(error) &&
-    (!error.response || [502, 503, 504].includes(error.response.status));
+  return !user && (COSTS_DEMO || (axios.isAxiosError(error) && !axios.isCancel(error) &&
+    (!error.response || [502, 503, 504].includes(error.response.status) ||
+      // Vite returns an empty 500 when its upstream API is not running.
+      (error.response.status === 500 && error.response.data === ''))));
 }
 
 export const loadCosts = createAsyncThunk<

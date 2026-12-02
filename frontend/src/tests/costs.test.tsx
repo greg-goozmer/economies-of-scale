@@ -40,6 +40,24 @@ describe('Redux и API издержек', () => {
     expect(store.getState().costs.mock).toBe(false);
     expect(store.getState().costs.error).toBe('Invalid range');
   });
+  it('использует mock при пустом 500 от отключённого upstream Vite только для гостя', async () => {
+    vi.spyOn(costsApi.api, 'listCosts').mockRejectedValue(new AxiosError('Proxy unavailable', 'ERR_BAD_RESPONSE', undefined, undefined, { ...response(''), status: 500 }));
+    const store = createCostsStore();
+    await store.dispatch(loadCosts({ minimum: '', maximum: '' }));
+    expect(store.getState().costs.mock).toBe(true);
+    expect(store.getState().costs.items).toHaveLength(COSTS_MOCK.length);
+    store.dispatch(setCostUser({ user_id: 1, user_name: 'test' }));
+    const result = await store.dispatch(loadCosts({ minimum: '', maximum: '' }));
+    expect(loadCosts.rejected.match(result)).toBe(true);
+    expect(store.getState().costs.items).toEqual([]);
+  });
+  it('не подменяет содержательную ошибку API 500 mock-данными', async () => {
+    vi.spyOn(costsApi.api, 'listCosts').mockRejectedValue(new AxiosError('Server error', 'ERR_BAD_RESPONSE', undefined, undefined, { ...response({ detail: 'Database error' }), status: 500 }));
+    const store = createCostsStore();
+    await store.dispatch(loadCosts({ minimum: '', maximum: '' }));
+    expect(store.getState().costs.mock).toBe(false);
+    expect(store.getState().costs.error).toBe('Database error');
+  });
   it('игнорирует запоздалый ответ предыдущего фильтра', async () => {
     let finish: (value: AxiosResponse) => void = () => {};
     vi.spyOn(costsApi.api, 'listCosts')
