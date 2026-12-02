@@ -1,55 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1060" viewBox="0 0 1450 1060"><rect width="1450" height="1060" fill="white"/><g font-family="Arial" fill="#111" font-size="17">
-<text x="725" y="32" text-anchor="middle" font-size="25" font-weight="bold">Масштаб — развертывание ЛР7</text>
-<rect x="30" y="70" width="390" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="45" y="102" font-weight="bold">Телефон / компьютер</text>
-<text x="45" y="145">React + Redux Toolkit + Axios</text>
-<text x="45" y="176">PWA: manifest, service worker, Cache API</text>
-<text x="45" y="207">Гость / создатель издержек</text>
-<rect x="520" y="70" width="440" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="535" y="102" font-weight="bold">GitHub Pages · HTTPS :443</text>
-<text x="535" y="145">Статические HTML, CSS, JS, фото, видео</text>
-<text x="535" y="176">React PWA · только COSTS_MOCK</text>
-<text x="535" y="207">/economies-of-scale-frontend/</text>
-<rect x="30" y="440" width="390" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="45" y="472" font-weight="bold">Ноутбук · Node.js / Vite :3443</text>
-<text x="45" y="515">TLS: сертификат DNS localhost + LAN IP</text>
-<text x="45" y="546">React SPA и обратный прокси</text>
-<text x="45" y="577">/api → :8000 · /s3 → :9000</text>
-<rect x="520" y="440" width="440" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="535" y="472" font-weight="bold">Ноутбук · FastAPI :8000</text>
-<text x="535" y="515">Домен /api/costs · 7 методов</text>
-<text x="535" y="546">Домен /api/users · вход / выход / регистрация</text>
-<text x="535" y="577">SQLAlchemy ORM · проверка cookie-сессии</text>
-<rect x="1030" y="70" width="390" height="240" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="1045" y="102" font-weight="bold">Docker · PostgreSQL :15432</text>
-<text x="1045" y="145">users · costs · cost_likes</text>
-<text x="1045" y="176">Пользователи, издержки и лайки</text>
-<rect x="1030" y="440" width="390" height="220" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="1045" y="472" font-weight="bold">Docker · Redis :16379</text>
-<text x="1045" y="515">cost_session:SHA256(token) → user_id</text>
-<text x="1045" y="546">Срок сессии TTL 3600 секунд</text>
-<rect x="520" y="810" width="440" height="200" rx="8" fill="#f4f4f4" stroke="#111"/>
-<text x="535" y="842" font-weight="bold">Docker · MinIO S3 :9000</text>
-<text x="535" y="885">Бакет costs</text>
-<text x="535" y="916">Изображения PNG · видео MP4</text>
-<polyline points="420,155 520,155" fill="none" stroke="#111" stroke-width="2"/>
-<text x="425" y="115" font-size="10">HTTPS :443</text>
-<text x="425" y="135" font-size="10">статика / PWA</text>
-<polyline points="225,310 225,440" fill="none" stroke="#111" stroke-width="2"/>
-<text x="35" y="390" font-size="10">HTTPS :3443</text>
-<text x="35" y="410" font-size="10">LAN Wi-Fi</text>
-<polyline points="420,540 520,540" fill="none" stroke="#111" stroke-width="2"/>
-<text x="425" y="490" font-size="10">HTTP :8000</text>
-<text x="425" y="510" font-size="10">/api</text>
-<text x="425" y="530" font-size="10">JSON / multipart</text>
-<polyline points="960,490 995,490 995,190 1030,190" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1040" y="360" font-size="10">PostgreSQL / TCP :15432</text>
-<polyline points="960,580 1030,580" fill="none" stroke="#111" stroke-width="2"/>
-<text x="1040" y="705" font-size="10">RESP / TCP :16379</text>
-<polyline points="850,660 850,810" fill="none" stroke="#111" stroke-width="2"/>
-<text x="855" y="755" font-size="10">S3 / HTTP :9000</text>
-<text x="855" y="775" font-size="10">загрузка файлов</text>
-<polyline points="225,660 225,910 520,910" fill="none" stroke="#111" stroke-width="2"/>
-<text x="35" y="855" font-size="10">HTTP :9000</text>
-<text x="35" y="875" font-size="10">/s3/costs/*</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1380" viewBox="0 0 900 1380">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="black" stroke-width="1"/></marker></defs>
+<rect width="900" height="1380" fill="white"/><g stroke="black" stroke-width="1.5" fill="white" font-family="Arial" font-size="22">
+<rect x="55" y="40" width="325" height="190" fill="#f1f1f1" stroke="none"/>
+<path d="M45 30 l15 -15 h310 l-15 15 Z"/>
+<path d="M355 30 l15 -15 v190 l-15 15 Z"/>
+<rect x="45" y="30" width="310" height="190"/>
+<text x="200.0" y="62" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">Телефон экономиста</text>
+<rect x="520" y="40" width="340" height="190" fill="#f1f1f1" stroke="none"/>
+<path d="M510 30 l15 -15 h325 l-15 15 Z"/>
+<path d="M835 30 l15 -15 v190 l-15 15 Z"/>
+<rect x="510" y="30" width="325" height="190"/>
+<text x="672.5" y="62" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">GitHub 185.199.108.153</text>
+<rect x="35" y="290" width="835" height="1060" fill="#f1f1f1" stroke="none"/>
+<path d="M25 280 l15 -15 h820 l-15 15 Z"/>
+<path d="M845 280 l15 -15 v1060 l-15 15 Z"/>
+<rect x="25" y="280" width="820" height="1060"/>
+<text x="435.0" y="312" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">Ноутбук 10.12.160.97</text>
+<rect x="105" y="560" width="435" height="190" fill="#f1f1f1" stroke="none"/>
+<path d="M95 550 l15 -15 h420 l-15 15 Z"/>
+<path d="M515 550 l15 -15 v190 l-15 15 Z"/>
+<rect x="95" y="550" width="420" height="190"/>
+<text x="305.0" y="582" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">Node.js / Vite</text>
+<rect x="255" y="880" width="545" height="170" fill="#f1f1f1" stroke="none"/>
+<path d="M245 870 l15 -15 h530 l-15 15 Z"/>
+<path d="M775 870 l15 -15 v170 l-15 15 Z"/>
+<rect x="245" y="870" width="530" height="170"/>
+<text x="510.0" y="902" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">Python / FastAPI</text>
+<rect x="75" y="1150" width="765" height="180" fill="#f1f1f1" stroke="none"/>
+<path d="M65 1140 l15 -15 h750 l-15 15 Z"/>
+<path d="M815 1140 l15 -15 v180 l-15 15 Z"/>
+<rect x="65" y="1140" width="750" height="180"/>
+<text x="440.0" y="1172" fill="black" stroke="none" font-size="23" text-anchor="middle" font-weight="bold">Docker</text>
+<polyline points="310,147 535,147" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="380" y="128" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">HTTPS :443</text>
+<polyline points="200,185 200,240 50,240 50,475 235,475 250,487" fill="none"/>
+<polyline points="175,430 175,460 250,460 250,487" fill="none"/>
+<text x="290" y="495" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">HTTPS :3443</text>
+<polyline points="250,513 250,550" fill="none"/>
+<polyline points="305,705 305,760 460,760 460,792" fill="none"/>
+<text x="490" y="775" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">HTTP :8000 · /api</text>
+<polyline points="460,818 460,870" fill="none"/>
+<polyline points="135,680 45,680 45,1255 90,1255" fill="none"/>
+<text x="62" y="815" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">HTTP :9000</text>
+<text x="62" y="839" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">/s3/costs/*</text>
+<polyline points="310,1010 310,1040 200,1100 200,1210" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="75" y="1105" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">HTTP :9000</text>
+<polyline points="500,1010 500,1040 330,1100 330,1190 475,1190 475,1210" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="350" y="1120" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">TCP :15432</text>
+<polyline points="690,1010 690,1040 715,1100 715,1210" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="580" y="1105" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">RESP :16379</text>
+<polyline points="635,620 515,620" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="540" y="603" fill="black" stroke="none" font-size="19" text-anchor="start" font-weight="normal">«deploy»</text>
+<rect x="98" y="118" width="220" height="75" fill="#f2f2f2" stroke="none"/>
+<rect x="90" y="110" width="220" height="75"/>
+<rect x="75" y="128" width="30" height="17"/>
+<rect x="75" y="157" width="30" height="17"/>
+<text x="206.0" y="141.0" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">Chrome / Safari</text>
+<text x="206.0" y="167.0" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">PWA «Масштаб»</text>
+<rect x="558" y="113" width="250" height="85" fill="#f2f2f2" stroke="none"/>
+<rect x="550" y="105" width="250" height="85"/>
+<rect x="535" y="123" width="30" height="17"/>
+<rect x="535" y="152" width="30" height="17"/>
+<text x="681.0" y="141.0" fill="black" stroke="none" font-size="19" text-anchor="middle" font-weight="bold">greg-goozmer.github.io</text>
+<text x="681.0" y="165.0" fill="black" stroke="none" font-size="19" text-anchor="middle" font-weight="bold">React PWA · mock</text>
+<rect x="83" y="358" width="210" height="80" fill="#f2f2f2" stroke="none"/>
+<rect x="75" y="350" width="210" height="80"/>
+<rect x="60" y="368" width="30" height="17"/>
+<rect x="60" y="397" width="30" height="17"/>
+<text x="186.0" y="383.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">Браузер</text>
+<text x="186.0" y="409.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">React / Redux</text>
+<rect x="143" y="628" width="340" height="85" fill="#f2f2f2" stroke="none"/>
+<rect x="135" y="620" width="340" height="85"/>
+<rect x="120" y="638" width="30" height="17"/>
+<rect x="120" y="667" width="30" height="17"/>
+<text x="311.0" y="656.0" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">HTTPS-сервер :3443</text>
+<text x="311.0" y="682.0" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">React SPA · /api · /s3</text>
+<rect x="293" y="938" width="440" height="80" fill="#f2f2f2" stroke="none"/>
+<rect x="285" y="930" width="440" height="80"/>
+<rect x="270" y="948" width="30" height="17"/>
+<rect x="270" y="977" width="30" height="17"/>
+<text x="511.0" y="963.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">REST-сервис :8000</text>
+<text x="511.0" y="989.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">/api/users · /api/costs</text>
+<rect x="113" y="1218" width="190" height="90" fill="#f2f2f2" stroke="none"/>
+<rect x="105" y="1210" width="190" height="90"/>
+<rect x="90" y="1228" width="30" height="17"/>
+<rect x="90" y="1257" width="30" height="17"/>
+<text x="206.0" y="1248.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">MinIO :9000</text>
+<text x="206.0" y="1274.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">S3 / HTTP</text>
+<rect x="363" y="1218" width="240" height="90" fill="#f2f2f2" stroke="none"/>
+<rect x="355" y="1210" width="240" height="90"/>
+<rect x="340" y="1228" width="30" height="17"/>
+<rect x="340" y="1257" width="30" height="17"/>
+<text x="481.0" y="1248.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">PostgreSQL :5432</text>
+<text x="481.0" y="1274.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">хост :15432</text>
+<rect x="643" y="1218" width="160" height="90" fill="#f2f2f2" stroke="none"/>
+<rect x="635" y="1210" width="160" height="90"/>
+<rect x="620" y="1228" width="30" height="17"/>
+<rect x="620" y="1257" width="30" height="17"/>
+<text x="721.0" y="1248.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">Redis :6379</text>
+<text x="721.0" y="1274.5" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">хост :16379</text>
+<circle cx="250" cy="500" r="13"/>
+<path d="M237 484 A20 20 0 1 0 263 484" fill="none"/>
+<text x="280" y="524" fill="black" stroke="none" font-size="21" text-anchor="start" font-weight="bold">/api</text>
+<circle cx="460" cy="805" r="13"/>
+<path d="M447 789 A20 20 0 1 0 473 789" fill="none"/>
+<text x="490" y="844" fill="black" stroke="none" font-size="21" text-anchor="start" font-weight="bold">WEB API</text>
+<path d="M635 555 H710 L740 585 V665 H635 Z"/><path d="M710 555 V585 H740" fill="none"/>
+<text x="687" y="700" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">index.html</text>
+<text x="687" y="726" fill="black" stroke="none" font-size="21" text-anchor="middle" font-weight="bold">React / Redux</text>
+<text x="450" y="1370" fill="black" stroke="none" font-size="17" text-anchor="middle" font-weight="normal">Pages — только mock; ноутбук — API и хранилища</text>
 </g></svg>

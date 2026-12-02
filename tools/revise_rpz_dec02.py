@@ -65,8 +65,8 @@ def h(text,struct=False,sub=False):
 def paras(text):
  for t in text.strip().split('\n\n'):add(t.strip())
 def figure(key,number,title,width=16.5):
- if key=='usecases':
-  p=add();p.add_run().add_picture(str(ROOT/'frontend/docs/costs_usecases.png'),width=Cm(width))
+ if key in ['usecases','deployment']:
+  p=add();p.add_run().add_picture(str(ROOT/'frontend/docs'/('costs_usecases.png' if key=='usecases' else 'costs_deployment.png')),width=Cm(width if key=='usecases' else min(width,14.4)))
  else:
   element=deepcopy(diagrams[key]);anchor.addprevious(element);p=Paragraph(element,doc._body)
   for shape in element.xpath('.//wp:extent'):
