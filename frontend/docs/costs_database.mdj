@@ -10651,1798 +10651,1737 @@
       "_parent": {
         "$ref": "8QPuaw10WQaiqIE8FIjZFQ=="
       },
-      "name": "ЛР6 Прецеденты интерфейса издержек",
+      "name": "ЛР6 Прецеденты экономистов",
       "ownedElements": [
         {
           "_type": "UMLUseCaseDiagram",
-          "_id": "0df031f0bb9f4b23917013",
+          "_id": "197214ea9d853e287eb6f616",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "ЛР6 Гость и создатель издержек",
-          "showGrid": false,
+          "name": "ЛР6 Экономисты — две колонки",
           "ownedViews": [
             {
               "_type": "UMLUseCaseSubjectView",
-              "_id": "0b51944f36d1363481e09abe",
+              "_id": "af656b1d5e1fbd20fcc47546",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "25374b0685b97288c480a9ec"
+                "$ref": "8d77a1d9551f9a72271894c3"
               },
-              "left": 290,
-              "top": 30,
-              "width": 710,
-              "height": 1400,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 190,
+              "top": 160,
+              "width": 840,
+              "height": 820,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "5484223391cf1e24d73bdeed",
+                  "_id": "6cbf4dd083c88603614d965c",
                   "_parent": {
-                    "$ref": "0b51944f36d1363481e09abe"
+                    "$ref": "af656b1d5e1fbd20fcc47546"
                   },
                   "model": {
-                    "$ref": "25374b0685b97288c480a9ec"
+                    "$ref": "8d77a1d9551f9a72271894c3"
                   },
-                  "left": 290,
-                  "top": 30,
-                  "width": 710,
-                  "height": 45,
+                  "left": 190,
+                  "top": 160,
+                  "width": 840,
+                  "height": 820,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "d57de650a18a445cb03ef5cd",
+                      "_id": "11b2d3c1ea5f48a182aefe68",
                       "_parent": {
-                        "$ref": "5484223391cf1e24d73bdeed"
+                        "$ref": "6cbf4dd083c88603614d965c"
                       },
-                      "left": 295,
-                      "top": 35,
-                      "width": 690,
-                      "height": 45,
-                      "text": "Масштаб — React-приложение",
+                      "text": "Масштаб — интерфейс издержек",
+                      "left": 195,
+                      "top": 170,
+                      "width": 830,
+                      "height": 800,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "d57de650a18a445cb03ef5cd"
+                    "$ref": "11b2d3c1ea5f48a182aefe68"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "a9a7058963c58cefedc0a46b",
+                  "_id": "a680df68ebb641a0e17fae93",
                   "_parent": {
-                    "$ref": "0b51944f36d1363481e09abe"
+                    "$ref": "af656b1d5e1fbd20fcc47546"
                   },
                   "model": {
-                    "$ref": "25374b0685b97288c480a9ec"
+                    "$ref": "8d77a1d9551f9a72271894c3"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "98ece9385d859967197d9d27",
+                  "_id": "6b7b7271370576780993cf4a",
                   "_parent": {
-                    "$ref": "0b51944f36d1363481e09abe"
+                    "$ref": "af656b1d5e1fbd20fcc47546"
                   },
                   "model": {
-                    "$ref": "25374b0685b97288c480a9ec"
+                    "$ref": "8d77a1d9551f9a72271894c3"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "5484223391cf1e24d73bdeed"
+                "$ref": "6cbf4dd083c88603614d965c"
               },
               "attributeCompartment": {
-                "$ref": "a9a7058963c58cefedc0a46b"
+                "$ref": "a680df68ebb641a0e17fae93"
               },
               "operationCompartment": {
-                "$ref": "98ece9385d859967197d9d27"
+                "$ref": "6b7b7271370576780993cf4a"
               }
             },
             {
               "_type": "UMLActorView",
-              "_id": "f08720a0b702412490333973",
+              "_id": "9af60edbf78a0feafb60129d",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "449ccf324078e60364842571"
+                "$ref": "6f9657f21a7756bbf808c599"
               },
-              "left": 55,
-              "top": 310,
-              "width": 150,
-              "height": 145,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 30,
+              "top": 430,
+              "width": 120,
+              "height": 190,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "f674ffab85cf15e806d19276",
+                  "_id": "bf202b9e5ce81988bbfa3036",
                   "_parent": {
-                    "$ref": "f08720a0b702412490333973"
+                    "$ref": "9af60edbf78a0feafb60129d"
                   },
                   "model": {
-                    "$ref": "449ccf324078e60364842571"
+                    "$ref": "6f9657f21a7756bbf808c599"
                   },
-                  "left": 55,
-                  "top": 310,
-                  "width": 105,
-                  "height": 45,
+                  "left": 30,
+                  "top": 430,
+                  "width": 120,
+                  "height": 190,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "2f55b13c73747bfe8e66c167",
+                      "_id": "213c96261fd993c1e88644bd",
                       "_parent": {
-                        "$ref": "f674ffab85cf15e806d19276"
+                        "$ref": "bf202b9e5ce81988bbfa3036"
                       },
-                      "left": 60,
-                      "top": 315,
-                      "width": 95,
-                      "height": 45,
-                      "text": "Гость",
+                      "text": "Экономист",
+                      "left": 35,
+                      "top": 440,
+                      "width": 110,
+                      "height": 170,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "2f55b13c73747bfe8e66c167"
+                    "$ref": "213c96261fd993c1e88644bd"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "daa3ddadaaa5b57c0dbce6f4",
+                  "_id": "73b77865592b7d361e120fb5",
                   "_parent": {
-                    "$ref": "f08720a0b702412490333973"
+                    "$ref": "9af60edbf78a0feafb60129d"
                   },
                   "model": {
-                    "$ref": "449ccf324078e60364842571"
+                    "$ref": "6f9657f21a7756bbf808c599"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "a10ad8d7be2535b53e834517",
+                  "_id": "80642a063fb0cdcc7fb55a81",
                   "_parent": {
-                    "$ref": "f08720a0b702412490333973"
+                    "$ref": "9af60edbf78a0feafb60129d"
                   },
                   "model": {
-                    "$ref": "449ccf324078e60364842571"
+                    "$ref": "6f9657f21a7756bbf808c599"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "f674ffab85cf15e806d19276"
+                "$ref": "bf202b9e5ce81988bbfa3036"
               },
               "attributeCompartment": {
-                "$ref": "daa3ddadaaa5b57c0dbce6f4"
+                "$ref": "73b77865592b7d361e120fb5"
               },
               "operationCompartment": {
-                "$ref": "a10ad8d7be2535b53e834517"
+                "$ref": "80642a063fb0cdcc7fb55a81"
               }
             },
             {
               "_type": "UMLActorView",
-              "_id": "1ea2c9c218071fa935e508c0",
+              "_id": "d39cf0bae32dba7638a5f7f2",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "c5a0a2561caf54d0cb24e4f4"
+                "$ref": "d383c8879548c49bdaf6a049"
               },
-              "left": 55,
-              "top": 1020,
-              "width": 150,
-              "height": 145,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 1060,
+              "top": 430,
+              "width": 160,
+              "height": 210,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "b5f0c23ed8815af041521490",
+                  "_id": "e1d6c825b1bb71ecccb8a10a",
                   "_parent": {
-                    "$ref": "1ea2c9c218071fa935e508c0"
+                    "$ref": "d39cf0bae32dba7638a5f7f2"
                   },
                   "model": {
-                    "$ref": "c5a0a2561caf54d0cb24e4f4"
+                    "$ref": "d383c8879548c49bdaf6a049"
                   },
-                  "left": 55,
-                  "top": 1020,
-                  "width": 105,
-                  "height": 45,
+                  "left": 1060,
+                  "top": 430,
+                  "width": 160,
+                  "height": 210,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "dc7acb5fddc2469608ae8a2b",
+                      "_id": "a1f565f8897547731b0e2e2b",
                       "_parent": {
-                        "$ref": "b5f0c23ed8815af041521490"
+                        "$ref": "e1d6c825b1bb71ecccb8a10a"
                       },
-                      "left": 60,
-                      "top": 1025,
-                      "width": 95,
-                      "height": 45,
-                      "text": "Создатель",
+                      "text": "Экономист\n(после входа)",
+                      "left": 1065,
+                      "top": 440,
+                      "width": 150,
+                      "height": 190,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "dc7acb5fddc2469608ae8a2b"
+                    "$ref": "a1f565f8897547731b0e2e2b"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "ffd7aeea9b7f101a5f67099d",
+                  "_id": "f5cf822f3ca902764d067d4a",
                   "_parent": {
-                    "$ref": "1ea2c9c218071fa935e508c0"
+                    "$ref": "d39cf0bae32dba7638a5f7f2"
                   },
                   "model": {
-                    "$ref": "c5a0a2561caf54d0cb24e4f4"
+                    "$ref": "d383c8879548c49bdaf6a049"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "55e7e43995c0cb677015b24e",
+                  "_id": "bebb805e9385b3d766d2b9a7",
                   "_parent": {
-                    "$ref": "1ea2c9c218071fa935e508c0"
+                    "$ref": "d39cf0bae32dba7638a5f7f2"
                   },
                   "model": {
-                    "$ref": "c5a0a2561caf54d0cb24e4f4"
+                    "$ref": "d383c8879548c49bdaf6a049"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "b5f0c23ed8815af041521490"
+                "$ref": "e1d6c825b1bb71ecccb8a10a"
               },
               "attributeCompartment": {
-                "$ref": "ffd7aeea9b7f101a5f67099d"
+                "$ref": "f5cf822f3ca902764d067d4a"
               },
               "operationCompartment": {
-                "$ref": "55e7e43995c0cb677015b24e"
+                "$ref": "bebb805e9385b3d766d2b9a7"
               }
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "45fdf9cedbc67e792a24fff4",
+              "_id": "a4c26ccd20118d3b4c4e723e",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "302ba91bdaae691d9bf506ac"
+                "$ref": "a158433e0bc0305cb49b865a"
               },
-              "left": 390,
-              "top": 96,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 217,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "561a08b8948a32139dfd6cb1",
+                  "_id": "fd8cdc8dda6a51cd267066cd",
                   "_parent": {
-                    "$ref": "45fdf9cedbc67e792a24fff4"
+                    "$ref": "a4c26ccd20118d3b4c4e723e"
                   },
                   "model": {
-                    "$ref": "302ba91bdaae691d9bf506ac"
+                    "$ref": "a158433e0bc0305cb49b865a"
                   },
-                  "left": 390,
-                  "top": 96,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 217,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "e8c07d189a2f2baa3662c706",
+                      "_id": "381c5b6a9ea9851344ac83b0",
                       "_parent": {
-                        "$ref": "561a08b8948a32139dfd6cb1"
+                        "$ref": "fd8cdc8dda6a51cd267066cd"
                       },
-                      "left": 395,
-                      "top": 101,
-                      "width": 354,
-                      "height": 45,
                       "text": "Просмотреть каталог\nиздержек",
+                      "left": 245,
+                      "top": 227,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "e8c07d189a2f2baa3662c706"
+                    "$ref": "381c5b6a9ea9851344ac83b0"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "035cab40c8a54e7b30b6e853",
+                  "_id": "15ca3484318acb5b0eec7aec",
                   "_parent": {
-                    "$ref": "45fdf9cedbc67e792a24fff4"
+                    "$ref": "a4c26ccd20118d3b4c4e723e"
                   },
                   "model": {
-                    "$ref": "302ba91bdaae691d9bf506ac"
+                    "$ref": "a158433e0bc0305cb49b865a"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "01840e42d9e503d680b29886",
+                  "_id": "398a49457edc9d9d51f8e29d",
                   "_parent": {
-                    "$ref": "45fdf9cedbc67e792a24fff4"
+                    "$ref": "a4c26ccd20118d3b4c4e723e"
                   },
                   "model": {
-                    "$ref": "302ba91bdaae691d9bf506ac"
+                    "$ref": "a158433e0bc0305cb49b865a"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "9d1e7ccfe375cf4e2520a94a",
+                  "_id": "f1da6328f1b5b0bcadc78668",
                   "_parent": {
-                    "$ref": "45fdf9cedbc67e792a24fff4"
+                    "$ref": "a4c26ccd20118d3b4c4e723e"
                   },
                   "model": {
-                    "$ref": "302ba91bdaae691d9bf506ac"
+                    "$ref": "a158433e0bc0305cb49b865a"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "561a08b8948a32139dfd6cb1"
+                "$ref": "fd8cdc8dda6a51cd267066cd"
               },
               "attributeCompartment": {
-                "$ref": "035cab40c8a54e7b30b6e853"
+                "$ref": "15ca3484318acb5b0eec7aec"
               },
               "operationCompartment": {
-                "$ref": "01840e42d9e503d680b29886"
+                "$ref": "398a49457edc9d9d51f8e29d"
               },
               "extensionPointCompartment": {
-                "$ref": "9d1e7ccfe375cf4e2520a94a"
+                "$ref": "f1da6328f1b5b0bcadc78668"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "ff856d7052937cdc1a4b558f",
+              "_id": "1c0682455f9ecf531fdbdfa9",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "fc8504268a112935089e7a1e"
+                "$ref": "27aef7c254c9e96a6d32fe7e"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "45fdf9cedbc67e792a24fff4"
+                "$ref": "a4c26ccd20118d3b4c4e723e"
               },
               "lineStyle": 1,
-              "points": "205:365;310:140;390:140"
+              "points": "130:500;210:260;240:260"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "952b06bf7e5778971ba7433a",
+              "_id": "d9f738f916e47975e815a38e",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "d801497ddd0b2b45660c652f"
+                "$ref": "149f320f5bac020ab73896c1"
               },
-              "left": 390,
-              "top": 206,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 337,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "14daf5af9560d5724c22d29f",
+                  "_id": "46b926d51ed78a2d5ff0ce33",
                   "_parent": {
-                    "$ref": "952b06bf7e5778971ba7433a"
+                    "$ref": "d9f738f916e47975e815a38e"
                   },
                   "model": {
-                    "$ref": "d801497ddd0b2b45660c652f"
+                    "$ref": "149f320f5bac020ab73896c1"
                   },
-                  "left": 390,
-                  "top": 206,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 337,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "d63f431541962805e8741117",
+                      "_id": "11ce84278dbab218bc7c00cd",
                       "_parent": {
-                        "$ref": "14daf5af9560d5724c22d29f"
+                        "$ref": "46b926d51ed78a2d5ff0ce33"
                       },
-                      "left": 395,
-                      "top": 211,
-                      "width": 354,
-                      "height": 45,
                       "text": "Отфильтровать каталог\nпо коду издержки",
+                      "left": 245,
+                      "top": 347,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "d63f431541962805e8741117"
+                    "$ref": "11ce84278dbab218bc7c00cd"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "e4f8a41f3173a845d668a598",
+                  "_id": "b9d6251d22fcf76069076562",
                   "_parent": {
-                    "$ref": "952b06bf7e5778971ba7433a"
+                    "$ref": "d9f738f916e47975e815a38e"
                   },
                   "model": {
-                    "$ref": "d801497ddd0b2b45660c652f"
+                    "$ref": "149f320f5bac020ab73896c1"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "9a070c15abcd43c727f7cbcd",
+                  "_id": "92d8e8250b3286972d277614",
                   "_parent": {
-                    "$ref": "952b06bf7e5778971ba7433a"
+                    "$ref": "d9f738f916e47975e815a38e"
                   },
                   "model": {
-                    "$ref": "d801497ddd0b2b45660c652f"
+                    "$ref": "149f320f5bac020ab73896c1"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "bccb6ecb785d8768ef51e9de",
+                  "_id": "32b3644850dbb1c00091201c",
                   "_parent": {
-                    "$ref": "952b06bf7e5778971ba7433a"
+                    "$ref": "d9f738f916e47975e815a38e"
                   },
                   "model": {
-                    "$ref": "d801497ddd0b2b45660c652f"
+                    "$ref": "149f320f5bac020ab73896c1"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "14daf5af9560d5724c22d29f"
+                "$ref": "46b926d51ed78a2d5ff0ce33"
               },
               "attributeCompartment": {
-                "$ref": "e4f8a41f3173a845d668a598"
+                "$ref": "b9d6251d22fcf76069076562"
               },
               "operationCompartment": {
-                "$ref": "9a070c15abcd43c727f7cbcd"
+                "$ref": "92d8e8250b3286972d277614"
               },
               "extensionPointCompartment": {
-                "$ref": "bccb6ecb785d8768ef51e9de"
+                "$ref": "32b3644850dbb1c00091201c"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "a239c60cc99b402da1390c4f",
+              "_id": "1d9196d4f6adb187592ef85f",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "1ef0849951759f1b74aec97e"
+                "$ref": "886e85b8eaab2f298946c354"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "952b06bf7e5778971ba7433a"
+                "$ref": "d9f738f916e47975e815a38e"
               },
               "lineStyle": 1,
-              "points": "205:365;310:250;390:250"
+              "points": "130:500;210:380;240:380"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "a90e956ac281ceb90185a4e5",
+              "_id": "db66522f93273ff44640c6ff",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "f5cf01a2fdfa6db83f15865f"
+                "$ref": "25446ee9eb3368fb8614e44c"
               },
-              "left": 390,
-              "top": 316,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 457,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "2959b69693244954c5de6294",
+                  "_id": "08867f0acccb878e45ef8f51",
                   "_parent": {
-                    "$ref": "a90e956ac281ceb90185a4e5"
+                    "$ref": "db66522f93273ff44640c6ff"
                   },
                   "model": {
-                    "$ref": "f5cf01a2fdfa6db83f15865f"
+                    "$ref": "25446ee9eb3368fb8614e44c"
                   },
-                  "left": 390,
-                  "top": 316,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 457,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "fdfb20e2a63f368f7a08eb9b",
+                      "_id": "68aa3e39201a3d13961a2ca8",
                       "_parent": {
-                        "$ref": "2959b69693244954c5de6294"
+                        "$ref": "08867f0acccb878e45ef8f51"
                       },
-                      "left": 395,
-                      "top": 321,
-                      "width": 354,
-                      "height": 45,
                       "text": "Просмотреть ленту,\nописание и параметры",
+                      "left": 245,
+                      "top": 467,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "fdfb20e2a63f368f7a08eb9b"
+                    "$ref": "68aa3e39201a3d13961a2ca8"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "eae490e85c30d1e9fdf0b30f",
+                  "_id": "4ed0c16fa58b0b8ee66a7627",
                   "_parent": {
-                    "$ref": "a90e956ac281ceb90185a4e5"
+                    "$ref": "db66522f93273ff44640c6ff"
                   },
                   "model": {
-                    "$ref": "f5cf01a2fdfa6db83f15865f"
+                    "$ref": "25446ee9eb3368fb8614e44c"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "f57e91424ba801a8c2e2a247",
+                  "_id": "b0be43caa1f4041c2ac63184",
                   "_parent": {
-                    "$ref": "a90e956ac281ceb90185a4e5"
+                    "$ref": "db66522f93273ff44640c6ff"
                   },
                   "model": {
-                    "$ref": "f5cf01a2fdfa6db83f15865f"
+                    "$ref": "25446ee9eb3368fb8614e44c"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "75e3d806d9d95b81669c1f79",
+                  "_id": "c9b6728f043b71f545096d39",
                   "_parent": {
-                    "$ref": "a90e956ac281ceb90185a4e5"
+                    "$ref": "db66522f93273ff44640c6ff"
                   },
                   "model": {
-                    "$ref": "f5cf01a2fdfa6db83f15865f"
+                    "$ref": "25446ee9eb3368fb8614e44c"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "2959b69693244954c5de6294"
+                "$ref": "08867f0acccb878e45ef8f51"
               },
               "attributeCompartment": {
-                "$ref": "eae490e85c30d1e9fdf0b30f"
+                "$ref": "4ed0c16fa58b0b8ee66a7627"
               },
               "operationCompartment": {
-                "$ref": "f57e91424ba801a8c2e2a247"
+                "$ref": "b0be43caa1f4041c2ac63184"
               },
               "extensionPointCompartment": {
-                "$ref": "75e3d806d9d95b81669c1f79"
+                "$ref": "c9b6728f043b71f545096d39"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "95e1d1394298bc854d86ed38",
+              "_id": "cdc675a6f9528f5b623de27b",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "eba29cdcf1b0337385457987"
+                "$ref": "1a0eb0923c349b6c82ec5403"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "a90e956ac281ceb90185a4e5"
+                "$ref": "db66522f93273ff44640c6ff"
               },
               "lineStyle": 1,
-              "points": "205:365;310:360;390:360"
+              "points": "130:500;210:500;240:500"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "e4327485f7b0e0057a063589",
+              "_id": "2b48723279ef0fd5f276dd24",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "0af23c3ce8347072ee94191e"
+                "$ref": "9596942eeec7d15999baac32"
               },
-              "left": 390,
-              "top": 426,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 577,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "b7a6412627cf56f3b93013f0",
+                  "_id": "fa79e1a704f5d9d89dc23751",
                   "_parent": {
-                    "$ref": "e4327485f7b0e0057a063589"
+                    "$ref": "2b48723279ef0fd5f276dd24"
                   },
                   "model": {
-                    "$ref": "0af23c3ce8347072ee94191e"
+                    "$ref": "9596942eeec7d15999baac32"
                   },
-                  "left": 390,
-                  "top": 426,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 577,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "c5335ab44f5c3df0856313df",
+                      "_id": "66629554b1b8e0858610db2e",
                       "_parent": {
-                        "$ref": "b7a6412627cf56f3b93013f0"
+                        "$ref": "fa79e1a704f5d9d89dc23751"
                       },
-                      "left": 395,
-                      "top": 431,
-                      "width": 354,
-                      "height": 45,
-                      "text": "Перейти к следующей\nиздержке в ленте",
+                      "text": "Перейти к следующей\nиздержке",
+                      "left": 245,
+                      "top": 587,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "c5335ab44f5c3df0856313df"
+                    "$ref": "66629554b1b8e0858610db2e"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "e2e98f62dbc191f2c645979f",
+                  "_id": "c7ec7c884abb2e5cc01589c8",
                   "_parent": {
-                    "$ref": "e4327485f7b0e0057a063589"
+                    "$ref": "2b48723279ef0fd5f276dd24"
                   },
                   "model": {
-                    "$ref": "0af23c3ce8347072ee94191e"
+                    "$ref": "9596942eeec7d15999baac32"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "36772dc1817ae91a5207fdd1",
+                  "_id": "be34ab91fd3cac7f1d8bda46",
                   "_parent": {
-                    "$ref": "e4327485f7b0e0057a063589"
+                    "$ref": "2b48723279ef0fd5f276dd24"
                   },
                   "model": {
-                    "$ref": "0af23c3ce8347072ee94191e"
+                    "$ref": "9596942eeec7d15999baac32"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "0fdea27aeee58f12b2fd22f6",
+                  "_id": "70d0b7bbed7c000086975cc3",
                   "_parent": {
-                    "$ref": "e4327485f7b0e0057a063589"
+                    "$ref": "2b48723279ef0fd5f276dd24"
                   },
                   "model": {
-                    "$ref": "0af23c3ce8347072ee94191e"
+                    "$ref": "9596942eeec7d15999baac32"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "b7a6412627cf56f3b93013f0"
+                "$ref": "fa79e1a704f5d9d89dc23751"
               },
               "attributeCompartment": {
-                "$ref": "e2e98f62dbc191f2c645979f"
+                "$ref": "c7ec7c884abb2e5cc01589c8"
               },
               "operationCompartment": {
-                "$ref": "36772dc1817ae91a5207fdd1"
+                "$ref": "be34ab91fd3cac7f1d8bda46"
               },
               "extensionPointCompartment": {
-                "$ref": "0fdea27aeee58f12b2fd22f6"
+                "$ref": "70d0b7bbed7c000086975cc3"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "6b47bde6d098babf7f806e9e",
+              "_id": "a2ea3d7e81faf703d994c799",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "a47f20f09511db3ea4765fb8"
+                "$ref": "d396dff9f3d6ad02ec1bdfc9"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "e4327485f7b0e0057a063589"
+                "$ref": "2b48723279ef0fd5f276dd24"
               },
               "lineStyle": 1,
-              "points": "205:365;310:470;390:470"
+              "points": "130:500;210:620;240:620"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "fb5f95ad49d5f4522f93ce1c",
+              "_id": "e00d674d2ab8fc5f6f92d2f4",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "7efe30405c2c8ed39502aee6"
+                "$ref": "0481846ef1f0530ef4e9c76d"
               },
-              "left": 390,
-              "top": 536,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 697,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "306aa0b2c58a3ab06efe57a7",
+                  "_id": "8ab66d39afd338069d2a0153",
                   "_parent": {
-                    "$ref": "fb5f95ad49d5f4522f93ce1c"
+                    "$ref": "e00d674d2ab8fc5f6f92d2f4"
                   },
                   "model": {
-                    "$ref": "7efe30405c2c8ed39502aee6"
+                    "$ref": "0481846ef1f0530ef4e9c76d"
                   },
-                  "left": 390,
-                  "top": 536,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 697,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "7bdc19e47ff20fe6dacac3be",
+                      "_id": "234edc2fe9c740859b8c6ecf",
                       "_parent": {
-                        "$ref": "306aa0b2c58a3ab06efe57a7"
+                        "$ref": "8ab66d39afd338069d2a0153"
                       },
-                      "left": 395,
-                      "top": 541,
-                      "width": 354,
-                      "height": 45,
                       "text": "Зарегистрироваться",
+                      "left": 245,
+                      "top": 707,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "7bdc19e47ff20fe6dacac3be"
+                    "$ref": "234edc2fe9c740859b8c6ecf"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "2fe3d068a616639469e43df8",
+                  "_id": "ac37d0a11260f9dfa1c05187",
                   "_parent": {
-                    "$ref": "fb5f95ad49d5f4522f93ce1c"
+                    "$ref": "e00d674d2ab8fc5f6f92d2f4"
                   },
                   "model": {
-                    "$ref": "7efe30405c2c8ed39502aee6"
+                    "$ref": "0481846ef1f0530ef4e9c76d"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "88209cafa642ffabaa5157a7",
+                  "_id": "3df7764392f7cf2ec6872075",
                   "_parent": {
-                    "$ref": "fb5f95ad49d5f4522f93ce1c"
+                    "$ref": "e00d674d2ab8fc5f6f92d2f4"
                   },
                   "model": {
-                    "$ref": "7efe30405c2c8ed39502aee6"
+                    "$ref": "0481846ef1f0530ef4e9c76d"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "5c7db697fd039a617b838104",
+                  "_id": "e031913a89848cd505336bc5",
                   "_parent": {
-                    "$ref": "fb5f95ad49d5f4522f93ce1c"
+                    "$ref": "e00d674d2ab8fc5f6f92d2f4"
                   },
                   "model": {
-                    "$ref": "7efe30405c2c8ed39502aee6"
+                    "$ref": "0481846ef1f0530ef4e9c76d"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "306aa0b2c58a3ab06efe57a7"
+                "$ref": "8ab66d39afd338069d2a0153"
               },
               "attributeCompartment": {
-                "$ref": "2fe3d068a616639469e43df8"
+                "$ref": "ac37d0a11260f9dfa1c05187"
               },
               "operationCompartment": {
-                "$ref": "88209cafa642ffabaa5157a7"
+                "$ref": "3df7764392f7cf2ec6872075"
               },
               "extensionPointCompartment": {
-                "$ref": "5c7db697fd039a617b838104"
+                "$ref": "e031913a89848cd505336bc5"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "f4f9030546fd1858156bbae7",
+              "_id": "105f15893029e40d0fa1050b",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "39250fc22b2a29540c399058"
+                "$ref": "5b51b4cd9a658bdd9f96358d"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "fb5f95ad49d5f4522f93ce1c"
+                "$ref": "e00d674d2ab8fc5f6f92d2f4"
               },
               "lineStyle": 1,
-              "points": "205:365;310:580;390:580"
+              "points": "130:500;210:740;240:740"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "24b07dd2f5503bdc845996e7",
+              "_id": "ce6db240605569377eb0a8c2",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "6c423353a6c43f5191c20999"
+                "$ref": "1e671fc9b174a07e024fc8f1"
               },
-              "left": 390,
-              "top": 646,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 240,
+              "top": 817,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "67c551f34f068ec9a2dac92c",
+                  "_id": "9ff38743c1b272b8080b33b8",
                   "_parent": {
-                    "$ref": "24b07dd2f5503bdc845996e7"
+                    "$ref": "ce6db240605569377eb0a8c2"
                   },
                   "model": {
-                    "$ref": "6c423353a6c43f5191c20999"
+                    "$ref": "1e671fc9b174a07e024fc8f1"
                   },
-                  "left": 390,
-                  "top": 646,
-                  "width": 364,
-                  "height": 45,
+                  "left": 240,
+                  "top": 817,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "02b1142c60c28a46f1d43baa",
+                      "_id": "8ab2a369d840e6e04263ce42",
                       "_parent": {
-                        "$ref": "67c551f34f068ec9a2dac92c"
+                        "$ref": "9ff38743c1b272b8080b33b8"
                       },
-                      "left": 395,
-                      "top": 651,
-                      "width": 354,
-                      "height": 45,
                       "text": "Войти в систему",
+                      "left": 245,
+                      "top": 827,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "02b1142c60c28a46f1d43baa"
+                    "$ref": "8ab2a369d840e6e04263ce42"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "12450f2bcf521d63623fa0db",
+                  "_id": "55f21e32feff58430600bd4a",
                   "_parent": {
-                    "$ref": "24b07dd2f5503bdc845996e7"
+                    "$ref": "ce6db240605569377eb0a8c2"
                   },
                   "model": {
-                    "$ref": "6c423353a6c43f5191c20999"
+                    "$ref": "1e671fc9b174a07e024fc8f1"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "8937fd31d32fbf3b250dd941",
+                  "_id": "e2d5c498c9e2e5e1908abbab",
                   "_parent": {
-                    "$ref": "24b07dd2f5503bdc845996e7"
+                    "$ref": "ce6db240605569377eb0a8c2"
                   },
                   "model": {
-                    "$ref": "6c423353a6c43f5191c20999"
+                    "$ref": "1e671fc9b174a07e024fc8f1"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "bc3fccc02254b13b08e5d047",
+                  "_id": "306451162adb1fbe2dc0cdde",
                   "_parent": {
-                    "$ref": "24b07dd2f5503bdc845996e7"
+                    "$ref": "ce6db240605569377eb0a8c2"
                   },
                   "model": {
-                    "$ref": "6c423353a6c43f5191c20999"
+                    "$ref": "1e671fc9b174a07e024fc8f1"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "67c551f34f068ec9a2dac92c"
+                "$ref": "9ff38743c1b272b8080b33b8"
               },
               "attributeCompartment": {
-                "$ref": "12450f2bcf521d63623fa0db"
+                "$ref": "55f21e32feff58430600bd4a"
               },
               "operationCompartment": {
-                "$ref": "8937fd31d32fbf3b250dd941"
+                "$ref": "e2d5c498c9e2e5e1908abbab"
               },
               "extensionPointCompartment": {
-                "$ref": "bc3fccc02254b13b08e5d047"
+                "$ref": "306451162adb1fbe2dc0cdde"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "50011a7a87c9f1adac274998",
+              "_id": "b1e8b84c4e95765ed014500a",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "5a0cbaf04c8d7c1cbfaa15ed"
+                "$ref": "618c3bdee9d4de74a9b59c6d"
               },
               "tail": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "head": {
-                "$ref": "24b07dd2f5503bdc845996e7"
+                "$ref": "ce6db240605569377eb0a8c2"
               },
               "lineStyle": 1,
-              "points": "205:365;310:690;390:690"
+              "points": "130:500;210:860;240:860"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "d989c743407ce118959fc679",
+              "_id": "a493afa7904f00c52c9ce70f",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "85a19815d4ff2317b59a134c"
+                "$ref": "47b708195d1b08defa26b252"
               },
-              "left": 390,
-              "top": 776,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 217,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "e5c0855d37cc889a317420d2",
+                  "_id": "c865df2c261b58e0df290e92",
                   "_parent": {
-                    "$ref": "d989c743407ce118959fc679"
+                    "$ref": "a493afa7904f00c52c9ce70f"
                   },
                   "model": {
-                    "$ref": "85a19815d4ff2317b59a134c"
+                    "$ref": "47b708195d1b08defa26b252"
                   },
-                  "left": 390,
-                  "top": 776,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 217,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "2ba0f0975429e98769dca92c",
+                      "_id": "c2cc117f600b6e746e10f3f1",
                       "_parent": {
-                        "$ref": "e5c0855d37cc889a317420d2"
+                        "$ref": "c865df2c261b58e0df290e92"
                       },
-                      "left": 395,
-                      "top": 781,
-                      "width": 354,
-                      "height": 45,
-                      "text": "Создать черновик:\nназвание, изображение, видео",
+                      "text": "Создать черновик:\nназвание, фото, видео",
+                      "left": 645,
+                      "top": 227,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "2ba0f0975429e98769dca92c"
+                    "$ref": "c2cc117f600b6e746e10f3f1"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "8c69684f4fa0a548e50578ba",
+                  "_id": "f5e182e253288f71e4890df2",
                   "_parent": {
-                    "$ref": "d989c743407ce118959fc679"
+                    "$ref": "a493afa7904f00c52c9ce70f"
                   },
                   "model": {
-                    "$ref": "85a19815d4ff2317b59a134c"
+                    "$ref": "47b708195d1b08defa26b252"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "db32b0745ab06fc86705ba9a",
+                  "_id": "e64e9843d8292feb97ab272b",
                   "_parent": {
-                    "$ref": "d989c743407ce118959fc679"
+                    "$ref": "a493afa7904f00c52c9ce70f"
                   },
                   "model": {
-                    "$ref": "85a19815d4ff2317b59a134c"
+                    "$ref": "47b708195d1b08defa26b252"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "a55c17b53e7d7af83f9779a2",
+                  "_id": "4b0977419ca78d7ab2607c5d",
                   "_parent": {
-                    "$ref": "d989c743407ce118959fc679"
+                    "$ref": "a493afa7904f00c52c9ce70f"
                   },
                   "model": {
-                    "$ref": "85a19815d4ff2317b59a134c"
+                    "$ref": "47b708195d1b08defa26b252"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "e5c0855d37cc889a317420d2"
+                "$ref": "c865df2c261b58e0df290e92"
               },
               "attributeCompartment": {
-                "$ref": "8c69684f4fa0a548e50578ba"
+                "$ref": "f5e182e253288f71e4890df2"
               },
               "operationCompartment": {
-                "$ref": "db32b0745ab06fc86705ba9a"
+                "$ref": "e64e9843d8292feb97ab272b"
               },
               "extensionPointCompartment": {
-                "$ref": "a55c17b53e7d7af83f9779a2"
+                "$ref": "4b0977419ca78d7ab2607c5d"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "2498c2915d1bcacded12990b",
+              "_id": "65fbafa851947dbd9b667526",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "39ea3f6d864cf14f2066b7f3"
+                "$ref": "014493a9440005713c7f5196"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "d989c743407ce118959fc679"
+                "$ref": "a493afa7904f00c52c9ce70f"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:820;390:820"
+              "points": "1100:500;1010:260;980:260"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "c7d40f743156e083050f7e84",
+              "_id": "69e390f5ebffa9d83054f743",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "1a4353e38105383ae13e1069"
+                "$ref": "0e0ad0bf6106c722ab4e61c2"
               },
-              "left": 390,
-              "top": 886,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 337,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "6669281cdf14decfecc06b1d",
+                  "_id": "5342507c8e78bc02264c2b07",
                   "_parent": {
-                    "$ref": "c7d40f743156e083050f7e84"
+                    "$ref": "69e390f5ebffa9d83054f743"
                   },
                   "model": {
-                    "$ref": "1a4353e38105383ae13e1069"
+                    "$ref": "0e0ad0bf6106c722ab4e61c2"
                   },
-                  "left": 390,
-                  "top": 886,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 337,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "28cb5ec7585e40a50c7b041b",
+                      "_id": "fbc6f808e6e89e69ce1ce25e",
                       "_parent": {
-                        "$ref": "6669281cdf14decfecc06b1d"
+                        "$ref": "5342507c8e78bc02264c2b07"
                       },
-                      "left": 395,
-                      "top": 891,
-                      "width": 354,
-                      "height": 45,
-                      "text": "Открыть собственный\nсохранённый черновик",
+                      "text": "Открыть свой\nсохранённый черновик",
+                      "left": 645,
+                      "top": 347,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "28cb5ec7585e40a50c7b041b"
+                    "$ref": "fbc6f808e6e89e69ce1ce25e"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "1c63e90bd35523469d6b7c7b",
+                  "_id": "8abfbf945ec1e46226a1c7a7",
                   "_parent": {
-                    "$ref": "c7d40f743156e083050f7e84"
+                    "$ref": "69e390f5ebffa9d83054f743"
                   },
                   "model": {
-                    "$ref": "1a4353e38105383ae13e1069"
+                    "$ref": "0e0ad0bf6106c722ab4e61c2"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "0c8d8ff549073d9d025ca3e8",
+                  "_id": "ab4cc994848265ab6d4330c6",
                   "_parent": {
-                    "$ref": "c7d40f743156e083050f7e84"
+                    "$ref": "69e390f5ebffa9d83054f743"
                   },
                   "model": {
-                    "$ref": "1a4353e38105383ae13e1069"
+                    "$ref": "0e0ad0bf6106c722ab4e61c2"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "de2d98204ab15069d229501d",
+                  "_id": "11532634a3e8c57bbf5a68c8",
                   "_parent": {
-                    "$ref": "c7d40f743156e083050f7e84"
+                    "$ref": "69e390f5ebffa9d83054f743"
                   },
                   "model": {
-                    "$ref": "1a4353e38105383ae13e1069"
+                    "$ref": "0e0ad0bf6106c722ab4e61c2"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "6669281cdf14decfecc06b1d"
+                "$ref": "5342507c8e78bc02264c2b07"
               },
               "attributeCompartment": {
-                "$ref": "1c63e90bd35523469d6b7c7b"
+                "$ref": "8abfbf945ec1e46226a1c7a7"
               },
               "operationCompartment": {
-                "$ref": "0c8d8ff549073d9d025ca3e8"
+                "$ref": "ab4cc994848265ab6d4330c6"
               },
               "extensionPointCompartment": {
-                "$ref": "de2d98204ab15069d229501d"
+                "$ref": "11532634a3e8c57bbf5a68c8"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "e05c4a12e139efe91b16ed60",
+              "_id": "81d41bdfc6c181d6b09c4658",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "92b2d12a360f91464f7a2bda"
+                "$ref": "0d8b70c66db9e0870a535934"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "c7d40f743156e083050f7e84"
+                "$ref": "69e390f5ebffa9d83054f743"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:930;390:930"
+              "points": "1100:500;1010:380;980:380"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "5e214d362f441129d9104c78",
+              "_id": "1dddddc164538fdc07c47b05",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "b9c3a730dae42c20458729a8"
+                "$ref": "6cd62bd9d4d2f8fde994105f"
               },
-              "left": 390,
-              "top": 996,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 457,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "14cc2ac4ece1c1af2a3dc07c",
+                  "_id": "230bf3712883bcd659151284",
                   "_parent": {
-                    "$ref": "5e214d362f441129d9104c78"
+                    "$ref": "1dddddc164538fdc07c47b05"
                   },
                   "model": {
-                    "$ref": "b9c3a730dae42c20458729a8"
+                    "$ref": "6cd62bd9d4d2f8fde994105f"
                   },
-                  "left": 390,
-                  "top": 996,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 457,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "59a388270c0cf70e64d4f243",
+                      "_id": "d27df912c308e3b12816767f",
                       "_parent": {
-                        "$ref": "14cc2ac4ece1c1af2a3dc07c"
+                        "$ref": "230bf3712883bcd659151284"
                       },
-                      "left": 395,
-                      "top": 1001,
-                      "width": 354,
-                      "height": 45,
-                      "text": "Заполнить описание, тип, код\nи опубликовать издержку",
+                      "text": "Указать описание, тип, код\nи опубликовать издержку",
+                      "left": 645,
+                      "top": 467,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "59a388270c0cf70e64d4f243"
+                    "$ref": "d27df912c308e3b12816767f"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "86a38641d64f6a6aa16f8abe",
+                  "_id": "402041a7906072ffc30ba12e",
                   "_parent": {
-                    "$ref": "5e214d362f441129d9104c78"
+                    "$ref": "1dddddc164538fdc07c47b05"
                   },
                   "model": {
-                    "$ref": "b9c3a730dae42c20458729a8"
+                    "$ref": "6cd62bd9d4d2f8fde994105f"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "f020ed00461fe85a050496af",
+                  "_id": "3ad4bafc6793bd1c71ae19f4",
                   "_parent": {
-                    "$ref": "5e214d362f441129d9104c78"
+                    "$ref": "1dddddc164538fdc07c47b05"
                   },
                   "model": {
-                    "$ref": "b9c3a730dae42c20458729a8"
+                    "$ref": "6cd62bd9d4d2f8fde994105f"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "16e4b243dd6ffad048bd05db",
+                  "_id": "73c9484f347efb2d7305f422",
                   "_parent": {
-                    "$ref": "5e214d362f441129d9104c78"
+                    "$ref": "1dddddc164538fdc07c47b05"
                   },
                   "model": {
-                    "$ref": "b9c3a730dae42c20458729a8"
+                    "$ref": "6cd62bd9d4d2f8fde994105f"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "14cc2ac4ece1c1af2a3dc07c"
+                "$ref": "230bf3712883bcd659151284"
               },
               "attributeCompartment": {
-                "$ref": "86a38641d64f6a6aa16f8abe"
+                "$ref": "402041a7906072ffc30ba12e"
               },
               "operationCompartment": {
-                "$ref": "f020ed00461fe85a050496af"
+                "$ref": "3ad4bafc6793bd1c71ae19f4"
               },
               "extensionPointCompartment": {
-                "$ref": "16e4b243dd6ffad048bd05db"
+                "$ref": "73c9484f347efb2d7305f422"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "3250d41fc9ffb81be775db7c",
+              "_id": "3a393dd89a5b3ff89e15ea04",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "6f1e9c5310d578bc9da0a804"
+                "$ref": "46865675d5769602149d3d02"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "5e214d362f441129d9104c78"
+                "$ref": "1dddddc164538fdc07c47b05"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:1040;390:1040"
+              "points": "1100:500;1010:500;980:500"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "b37984bf9e997965ec33f587",
+              "_id": "9acab71718b3a76222d32205",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "dd6f8838b43f2b4058d382d1"
+                "$ref": "55c9cc3632dda5c3ff492024"
               },
-              "left": 390,
-              "top": 1106,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 577,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "370503ba9bad4922a6b37660",
+                  "_id": "184ce0ce73131169ef1804cf",
                   "_parent": {
-                    "$ref": "b37984bf9e997965ec33f587"
+                    "$ref": "9acab71718b3a76222d32205"
                   },
                   "model": {
-                    "$ref": "dd6f8838b43f2b4058d382d1"
+                    "$ref": "55c9cc3632dda5c3ff492024"
                   },
-                  "left": 390,
-                  "top": 1106,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 577,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "03f60bf4d207e9574b271add",
+                      "_id": "bac224526c7011dba9a43d6e",
                       "_parent": {
-                        "$ref": "370503ba9bad4922a6b37660"
+                        "$ref": "184ce0ce73131169ef1804cf"
                       },
-                      "left": 395,
-                      "top": 1111,
-                      "width": 354,
-                      "height": 45,
-                      "text": "Удалить собственную\nиздержку",
+                      "text": "Удалить свою\nиздержку",
+                      "left": 645,
+                      "top": 587,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "03f60bf4d207e9574b271add"
+                    "$ref": "bac224526c7011dba9a43d6e"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "9694b8ad208869ea3d2e9c36",
+                  "_id": "e2d3b958abdcf3dd18f1371d",
                   "_parent": {
-                    "$ref": "b37984bf9e997965ec33f587"
+                    "$ref": "9acab71718b3a76222d32205"
                   },
                   "model": {
-                    "$ref": "dd6f8838b43f2b4058d382d1"
+                    "$ref": "55c9cc3632dda5c3ff492024"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "c041153baa843d994ade9f70",
+                  "_id": "9e3ca3da12c08073c6dbf826",
                   "_parent": {
-                    "$ref": "b37984bf9e997965ec33f587"
+                    "$ref": "9acab71718b3a76222d32205"
                   },
                   "model": {
-                    "$ref": "dd6f8838b43f2b4058d382d1"
+                    "$ref": "55c9cc3632dda5c3ff492024"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "4cdce872534465255310582a",
+                  "_id": "a71a21b01fd2c996706d9ad8",
                   "_parent": {
-                    "$ref": "b37984bf9e997965ec33f587"
+                    "$ref": "9acab71718b3a76222d32205"
                   },
                   "model": {
-                    "$ref": "dd6f8838b43f2b4058d382d1"
+                    "$ref": "55c9cc3632dda5c3ff492024"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "370503ba9bad4922a6b37660"
+                "$ref": "184ce0ce73131169ef1804cf"
               },
               "attributeCompartment": {
-                "$ref": "9694b8ad208869ea3d2e9c36"
+                "$ref": "e2d3b958abdcf3dd18f1371d"
               },
               "operationCompartment": {
-                "$ref": "c041153baa843d994ade9f70"
+                "$ref": "9e3ca3da12c08073c6dbf826"
               },
               "extensionPointCompartment": {
-                "$ref": "4cdce872534465255310582a"
+                "$ref": "a71a21b01fd2c996706d9ad8"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "29cba5bbf030141224b6f3f0",
+              "_id": "58d3b29a9a9ea650c9025a67",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "712c0e825ba5c6ddd0d75abe"
+                "$ref": "084262d139767f085a7947d3"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "b37984bf9e997965ec33f587"
+                "$ref": "9acab71718b3a76222d32205"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:1150;390:1150"
+              "points": "1100:500;1010:620;980:620"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "c745edfed1a89d55eacb5423",
+              "_id": "c101d48591033a951a0719d4",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "d7ab325506c0ce4983578fb0"
+                "$ref": "b988dcd2062cadf9a97132db"
               },
-              "left": 390,
-              "top": 1216,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 697,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "d07294970a94c1019c9563e6",
+                  "_id": "b268a372cae5f3f5433316ff",
                   "_parent": {
-                    "$ref": "c745edfed1a89d55eacb5423"
+                    "$ref": "c101d48591033a951a0719d4"
                   },
                   "model": {
-                    "$ref": "d7ab325506c0ce4983578fb0"
+                    "$ref": "b988dcd2062cadf9a97132db"
                   },
-                  "left": 390,
-                  "top": 1216,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 697,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "a68a730afc334462e1032980",
+                      "_id": "5f76d3875988f05d716eb273",
                       "_parent": {
-                        "$ref": "d07294970a94c1019c9563e6"
+                        "$ref": "b268a372cae5f3f5433316ff"
                       },
-                      "left": 395,
-                      "top": 1221,
-                      "width": 354,
-                      "height": 45,
                       "text": "Поставить или отменить\nлайк издержке",
+                      "left": 645,
+                      "top": 707,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "a68a730afc334462e1032980"
+                    "$ref": "5f76d3875988f05d716eb273"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "03d415848d8604559d6ca2dd",
+                  "_id": "1d00b8b2690b238399396a8b",
                   "_parent": {
-                    "$ref": "c745edfed1a89d55eacb5423"
+                    "$ref": "c101d48591033a951a0719d4"
                   },
                   "model": {
-                    "$ref": "d7ab325506c0ce4983578fb0"
+                    "$ref": "b988dcd2062cadf9a97132db"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "ac2ce86018892df7dd1e5304",
+                  "_id": "fe8c99709cd9a99913051505",
                   "_parent": {
-                    "$ref": "c745edfed1a89d55eacb5423"
+                    "$ref": "c101d48591033a951a0719d4"
                   },
                   "model": {
-                    "$ref": "d7ab325506c0ce4983578fb0"
+                    "$ref": "b988dcd2062cadf9a97132db"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "87353b53c1fd75241c0210e3",
+                  "_id": "5316f6544adb483e297e6888",
                   "_parent": {
-                    "$ref": "c745edfed1a89d55eacb5423"
+                    "$ref": "c101d48591033a951a0719d4"
                   },
                   "model": {
-                    "$ref": "d7ab325506c0ce4983578fb0"
+                    "$ref": "b988dcd2062cadf9a97132db"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "d07294970a94c1019c9563e6"
+                "$ref": "b268a372cae5f3f5433316ff"
               },
               "attributeCompartment": {
-                "$ref": "03d415848d8604559d6ca2dd"
+                "$ref": "1d00b8b2690b238399396a8b"
               },
               "operationCompartment": {
-                "$ref": "ac2ce86018892df7dd1e5304"
+                "$ref": "fe8c99709cd9a99913051505"
               },
               "extensionPointCompartment": {
-                "$ref": "87353b53c1fd75241c0210e3"
+                "$ref": "5316f6544adb483e297e6888"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "e737efbaa26f630485d464f3",
+              "_id": "4f97726f0709db354fe43c0d",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "57e40078707ceee0f663f589"
+                "$ref": "03ca178366f588a4203fabad"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "c745edfed1a89d55eacb5423"
+                "$ref": "c101d48591033a951a0719d4"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:1260;390:1260"
+              "points": "1100:500;1010:740;980:740"
             },
             {
               "_type": "UMLUseCaseView",
-              "_id": "94ffe5ca4f5b71d6cc7263c1",
+              "_id": "7cf0b6b4bae1370a973c28a0",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "44c54e7af74694ac760f0639"
+                "$ref": "d748410ff920e80a77f1c687"
               },
-              "left": 390,
-              "top": 1326,
-              "width": 520,
-              "height": 88,
-              "font": "Arial;20;0",
-              "fillColor": "#ffffff",
-              "lineColor": "#000000",
+              "left": 640,
+              "top": 817,
+              "width": 340,
+              "height": 86,
+              "font": "Arial;19;0",
               "wordWrap": true,
-              "suppressAttributes": true,
-              "suppressOperations": true,
               "showShadow": false,
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "c41c56f5be97eaa04bd2a696",
+                  "_id": "5e3654eb80c5659f74d7c5af",
                   "_parent": {
-                    "$ref": "94ffe5ca4f5b71d6cc7263c1"
+                    "$ref": "7cf0b6b4bae1370a973c28a0"
                   },
                   "model": {
-                    "$ref": "44c54e7af74694ac760f0639"
+                    "$ref": "d748410ff920e80a77f1c687"
                   },
-                  "left": 390,
-                  "top": 1326,
-                  "width": 364,
-                  "height": 45,
+                  "left": 640,
+                  "top": 817,
+                  "width": 340,
+                  "height": 86,
                   "wordWrap": true,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "d29f6b18e1e4deca1be596fe",
+                      "_id": "d350de5530004b8fb28ec688",
                       "_parent": {
-                        "$ref": "c41c56f5be97eaa04bd2a696"
+                        "$ref": "5e3654eb80c5659f74d7c5af"
                       },
-                      "left": 395,
-                      "top": 1331,
-                      "width": 354,
-                      "height": 45,
                       "text": "Выйти из системы",
+                      "left": 645,
+                      "top": 827,
+                      "width": 330,
+                      "height": 66,
+                      "font": "Arial;19;0",
                       "wordWrap": true,
-                      "font": "Arial;20;1",
                       "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "d29f6b18e1e4deca1be596fe"
+                    "$ref": "d350de5530004b8fb28ec688"
                   }
                 },
                 {
                   "_type": "UMLAttributeCompartmentView",
-                  "_id": "40c2be79ad7b55288de18171",
+                  "_id": "434bb124610858bfb85ade86",
                   "_parent": {
-                    "$ref": "94ffe5ca4f5b71d6cc7263c1"
+                    "$ref": "7cf0b6b4bae1370a973c28a0"
                   },
                   "model": {
-                    "$ref": "44c54e7af74694ac760f0639"
+                    "$ref": "d748410ff920e80a77f1c687"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLOperationCompartmentView",
-                  "_id": "2a1a9a5641625c687ef40600",
+                  "_id": "a7d5acc0b7a969cc1499908f",
                   "_parent": {
-                    "$ref": "94ffe5ca4f5b71d6cc7263c1"
+                    "$ref": "7cf0b6b4bae1370a973c28a0"
                   },
                   "model": {
-                    "$ref": "44c54e7af74694ac760f0639"
+                    "$ref": "d748410ff920e80a77f1c687"
                   },
                   "visible": false
                 },
                 {
                   "_type": "UMLExtensionPointCompartmentView",
-                  "_id": "7aeb50beba85374223e69b5a",
+                  "_id": "37672842a095175055fad4ed",
                   "_parent": {
-                    "$ref": "94ffe5ca4f5b71d6cc7263c1"
+                    "$ref": "7cf0b6b4bae1370a973c28a0"
                   },
                   "model": {
-                    "$ref": "44c54e7af74694ac760f0639"
+                    "$ref": "d748410ff920e80a77f1c687"
                   },
                   "visible": false
                 }
               ],
               "nameCompartment": {
-                "$ref": "c41c56f5be97eaa04bd2a696"
+                "$ref": "5e3654eb80c5659f74d7c5af"
               },
               "attributeCompartment": {
-                "$ref": "40c2be79ad7b55288de18171"
+                "$ref": "434bb124610858bfb85ade86"
               },
               "operationCompartment": {
-                "$ref": "2a1a9a5641625c687ef40600"
+                "$ref": "a7d5acc0b7a969cc1499908f"
               },
               "extensionPointCompartment": {
-                "$ref": "7aeb50beba85374223e69b5a"
+                "$ref": "37672842a095175055fad4ed"
               }
             },
             {
               "_type": "UMLAssociationView",
-              "_id": "641f0969ffd9a7e5648501a2",
+              "_id": "c2f6c20cf0f36919a26d9d0d",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "5580f8f68540012b730196bc"
+                "$ref": "92ce21de67f819a49dc9d5ee"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "94ffe5ca4f5b71d6cc7263c1"
+                "$ref": "7cf0b6b4bae1370a973c28a0"
               },
               "lineStyle": 1,
-              "points": "205:1075;310:1370;390:1370"
+              "points": "1100:500;1010:860;980:860"
             },
             {
               "_type": "UMLGeneralizationView",
-              "_id": "efc4436960358ea3d39e216a",
+              "_id": "96085d144e3f1a7bcf5878b0",
               "_parent": {
-                "$ref": "0df031f0bb9f4b23917013"
+                "$ref": "197214ea9d853e287eb6f616"
               },
               "model": {
-                "$ref": "026cedd62d0dd3b8ed1392eb"
+                "$ref": "d6157ae02d9826d9e51ba709"
               },
               "tail": {
-                "$ref": "1ea2c9c218071fa935e508c0"
+                "$ref": "d39cf0bae32dba7638a5f7f2"
               },
               "head": {
-                "$ref": "f08720a0b702412490333973"
+                "$ref": "9af60edbf78a0feafb60129d"
               },
               "lineStyle": 1,
-              "points": "130:1020;130:465"
+              "points": "1140:430;1140:80;90:80;90:430"
             }
           ]
         },
         {
           "_type": "UMLUseCaseSubject",
-          "_id": "25374b0685b97288c480a9ec",
+          "_id": "8d77a1d9551f9a72271894c3",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Масштаб — React-приложение"
+          "name": "Масштаб — интерфейс издержек"
         },
         {
           "_type": "UMLActor",
-          "_id": "449ccf324078e60364842571",
+          "_id": "6f9657f21a7756bbf808c599",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Гость"
+          "name": "Экономист"
         },
         {
           "_type": "UMLActor",
-          "_id": "c5a0a2561caf54d0cb24e4f4",
+          "_id": "d383c8879548c49bdaf6a049",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Создатель",
+          "name": "Экономист (после входа)",
           "ownedElements": [
             {
               "_type": "UMLGeneralization",
-              "_id": "026cedd62d0dd3b8ed1392eb",
+              "_id": "d6157ae02d9826d9e51ba709",
               "_parent": {
-                "$ref": "c5a0a2561caf54d0cb24e4f4"
+                "$ref": "d383c8879548c49bdaf6a049"
               },
               "source": {
-                "$ref": "c5a0a2561caf54d0cb24e4f4"
+                "$ref": "d383c8879548c49bdaf6a049"
               },
               "target": {
-                "$ref": "449ccf324078e60364842571"
+                "$ref": "6f9657f21a7756bbf808c599"
               }
             }
           ]
         },
         {
           "_type": "UMLUseCase",
-          "_id": "302ba91bdaae691d9bf506ac",
+          "_id": "a158433e0bc0305cb49b865a",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12450,34 +12389,34 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "fc8504268a112935089e7a1e",
+          "_id": "27aef7c254c9e96a6d32fe7e",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "3c144c6eeb65dbb979208ace",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "41b5e9ddc02194cc4dc968e9",
             "_parent": {
-              "$ref": "fc8504268a112935089e7a1e"
+              "$ref": "27aef7c254c9e96a6d32fe7e"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "1bbda801dcf719b929bba706",
-            "reference": {
-              "$ref": "302ba91bdaae691d9bf506ac"
-            },
+            "_id": "167da33a52ef96c7225a25c8",
             "_parent": {
-              "$ref": "fc8504268a112935089e7a1e"
+              "$ref": "27aef7c254c9e96a6d32fe7e"
+            },
+            "reference": {
+              "$ref": "a158433e0bc0305cb49b865a"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "d801497ddd0b2b45660c652f",
+          "_id": "149f320f5bac020ab73896c1",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12485,34 +12424,34 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "1ef0849951759f1b74aec97e",
+          "_id": "886e85b8eaab2f298946c354",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "31003134eed273f708d7703a",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "36be855c0e7375dac3995f9b",
             "_parent": {
-              "$ref": "1ef0849951759f1b74aec97e"
+              "$ref": "886e85b8eaab2f298946c354"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "9f972bc35cf16b670bf2fad6",
-            "reference": {
-              "$ref": "d801497ddd0b2b45660c652f"
-            },
+            "_id": "8b3a57013661a2179fcb3f28",
             "_parent": {
-              "$ref": "1ef0849951759f1b74aec97e"
+              "$ref": "886e85b8eaab2f298946c354"
+            },
+            "reference": {
+              "$ref": "149f320f5bac020ab73896c1"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "f5cf01a2fdfa6db83f15865f",
+          "_id": "25446ee9eb3368fb8614e44c",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12520,69 +12459,69 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "eba29cdcf1b0337385457987",
+          "_id": "1a0eb0923c349b6c82ec5403",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "4f19cfef19a08bd5bb2955ba",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "74689c0e7b3064581b8b50f9",
             "_parent": {
-              "$ref": "eba29cdcf1b0337385457987"
+              "$ref": "1a0eb0923c349b6c82ec5403"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "b4aaca20a2654ee3ff92dd92",
-            "reference": {
-              "$ref": "f5cf01a2fdfa6db83f15865f"
-            },
+            "_id": "27344df53af213a299eb253a",
             "_parent": {
-              "$ref": "eba29cdcf1b0337385457987"
+              "$ref": "1a0eb0923c349b6c82ec5403"
+            },
+            "reference": {
+              "$ref": "25446ee9eb3368fb8614e44c"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "0af23c3ce8347072ee94191e",
+          "_id": "9596942eeec7d15999baac32",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Перейти к следующей издержке в ленте"
+          "name": "Перейти к следующей издержке"
         },
         {
           "_type": "UMLAssociation",
-          "_id": "a47f20f09511db3ea4765fb8",
+          "_id": "d396dff9f3d6ad02ec1bdfc9",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "bc5e0da040cef2e614d59302",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "0233219ed6a0496e24828c22",
             "_parent": {
-              "$ref": "a47f20f09511db3ea4765fb8"
+              "$ref": "d396dff9f3d6ad02ec1bdfc9"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "1103422ed7bd627f96497622",
-            "reference": {
-              "$ref": "0af23c3ce8347072ee94191e"
-            },
+            "_id": "59098dc511db2c367c0658d5",
             "_parent": {
-              "$ref": "a47f20f09511db3ea4765fb8"
+              "$ref": "d396dff9f3d6ad02ec1bdfc9"
+            },
+            "reference": {
+              "$ref": "9596942eeec7d15999baac32"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "7efe30405c2c8ed39502aee6",
+          "_id": "0481846ef1f0530ef4e9c76d",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12590,34 +12529,34 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "39250fc22b2a29540c399058",
+          "_id": "5b51b4cd9a658bdd9f96358d",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "f421b0ba07b84126585a42f9",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "c9ed8d1377e78b5138a0eccc",
             "_parent": {
-              "$ref": "39250fc22b2a29540c399058"
+              "$ref": "5b51b4cd9a658bdd9f96358d"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "82f22c0eaa96aaa45e842ea8",
-            "reference": {
-              "$ref": "7efe30405c2c8ed39502aee6"
-            },
+            "_id": "f2d12832025963f6026c17f8",
             "_parent": {
-              "$ref": "39250fc22b2a29540c399058"
+              "$ref": "5b51b4cd9a658bdd9f96358d"
+            },
+            "reference": {
+              "$ref": "0481846ef1f0530ef4e9c76d"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "6c423353a6c43f5191c20999",
+          "_id": "1e671fc9b174a07e024fc8f1",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12625,174 +12564,174 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "5a0cbaf04c8d7c1cbfaa15ed",
+          "_id": "618c3bdee9d4de74a9b59c6d",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "94db7ff41e31804e93d1d98a",
-            "reference": {
-              "$ref": "449ccf324078e60364842571"
-            },
+            "_id": "acf187e3e5549dc93ae1cca1",
             "_parent": {
-              "$ref": "5a0cbaf04c8d7c1cbfaa15ed"
+              "$ref": "618c3bdee9d4de74a9b59c6d"
+            },
+            "reference": {
+              "$ref": "6f9657f21a7756bbf808c599"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "ab9e88072cc822e6efb0c847",
-            "reference": {
-              "$ref": "6c423353a6c43f5191c20999"
-            },
+            "_id": "c576a71a01fdf23ee30f50f8",
             "_parent": {
-              "$ref": "5a0cbaf04c8d7c1cbfaa15ed"
+              "$ref": "618c3bdee9d4de74a9b59c6d"
+            },
+            "reference": {
+              "$ref": "1e671fc9b174a07e024fc8f1"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "85a19815d4ff2317b59a134c",
+          "_id": "47b708195d1b08defa26b252",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Создать черновик: название, изображение, видео"
+          "name": "Создать черновик: название, фото, видео"
         },
         {
           "_type": "UMLAssociation",
-          "_id": "39ea3f6d864cf14f2066b7f3",
+          "_id": "014493a9440005713c7f5196",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "992f9bd0b7d98eb9da66d0a6",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "8482690d85d58ac58f909eba",
             "_parent": {
-              "$ref": "39ea3f6d864cf14f2066b7f3"
+              "$ref": "014493a9440005713c7f5196"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "68d4cd4d5dc903e0fac167db",
-            "reference": {
-              "$ref": "85a19815d4ff2317b59a134c"
-            },
+            "_id": "7fb0f3fb59e66c891c5a1838",
             "_parent": {
-              "$ref": "39ea3f6d864cf14f2066b7f3"
+              "$ref": "014493a9440005713c7f5196"
+            },
+            "reference": {
+              "$ref": "47b708195d1b08defa26b252"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "1a4353e38105383ae13e1069",
+          "_id": "0e0ad0bf6106c722ab4e61c2",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Открыть собственный сохранённый черновик"
+          "name": "Открыть свой сохранённый черновик"
         },
         {
           "_type": "UMLAssociation",
-          "_id": "92b2d12a360f91464f7a2bda",
+          "_id": "0d8b70c66db9e0870a535934",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "96e4fe810454107a0f64a5b7",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "b1485d83159024174062b399",
             "_parent": {
-              "$ref": "92b2d12a360f91464f7a2bda"
+              "$ref": "0d8b70c66db9e0870a535934"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "8e04a18c5e563a1f20c66334",
-            "reference": {
-              "$ref": "1a4353e38105383ae13e1069"
-            },
+            "_id": "f85894ccb30b837656fbba5f",
             "_parent": {
-              "$ref": "92b2d12a360f91464f7a2bda"
+              "$ref": "0d8b70c66db9e0870a535934"
+            },
+            "reference": {
+              "$ref": "0e0ad0bf6106c722ab4e61c2"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "b9c3a730dae42c20458729a8",
+          "_id": "6cd62bd9d4d2f8fde994105f",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Заполнить описание, тип, код и опубликовать издержку"
+          "name": "Указать описание, тип, код и опубликовать издержку"
         },
         {
           "_type": "UMLAssociation",
-          "_id": "6f1e9c5310d578bc9da0a804",
+          "_id": "46865675d5769602149d3d02",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "194836a036d8b2582986009f",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "64cb5607f6df9ca89db06125",
             "_parent": {
-              "$ref": "6f1e9c5310d578bc9da0a804"
+              "$ref": "46865675d5769602149d3d02"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "ec2f3782560e39b3c1eb5eae",
-            "reference": {
-              "$ref": "b9c3a730dae42c20458729a8"
-            },
+            "_id": "26767744e92ffe1f5dffc717",
             "_parent": {
-              "$ref": "6f1e9c5310d578bc9da0a804"
+              "$ref": "46865675d5769602149d3d02"
+            },
+            "reference": {
+              "$ref": "6cd62bd9d4d2f8fde994105f"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "dd6f8838b43f2b4058d382d1",
+          "_id": "55c9cc3632dda5c3ff492024",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
-          "name": "Удалить собственную издержку"
+          "name": "Удалить свою издержку"
         },
         {
           "_type": "UMLAssociation",
-          "_id": "712c0e825ba5c6ddd0d75abe",
+          "_id": "084262d139767f085a7947d3",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "19ce8e682fe2182368297b66",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "23b58c7f7b1b4e1d276e6682",
             "_parent": {
-              "$ref": "712c0e825ba5c6ddd0d75abe"
+              "$ref": "084262d139767f085a7947d3"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "79d524a2b1f9ded5aab9d435",
-            "reference": {
-              "$ref": "dd6f8838b43f2b4058d382d1"
-            },
+            "_id": "3b6a08cf274151cb8f5ebce6",
             "_parent": {
-              "$ref": "712c0e825ba5c6ddd0d75abe"
+              "$ref": "084262d139767f085a7947d3"
+            },
+            "reference": {
+              "$ref": "55c9cc3632dda5c3ff492024"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "d7ab325506c0ce4983578fb0",
+          "_id": "b988dcd2062cadf9a97132db",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12800,34 +12739,34 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "57e40078707ceee0f663f589",
+          "_id": "03ca178366f588a4203fabad",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "867182e387c01bc583d7d4eb",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "69ab153bea5a529a033ad72f",
             "_parent": {
-              "$ref": "57e40078707ceee0f663f589"
+              "$ref": "03ca178366f588a4203fabad"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "f7dc62733a0282b6a77209e3",
-            "reference": {
-              "$ref": "d7ab325506c0ce4983578fb0"
-            },
+            "_id": "0b697fb0771a8d4ab9171aa8",
             "_parent": {
-              "$ref": "57e40078707ceee0f663f589"
+              "$ref": "03ca178366f588a4203fabad"
+            },
+            "reference": {
+              "$ref": "b988dcd2062cadf9a97132db"
             }
           }
         },
         {
           "_type": "UMLUseCase",
-          "_id": "44c54e7af74694ac760f0639",
+          "_id": "d748410ff920e80a77f1c687",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
@@ -12835,28 +12774,28 @@
         },
         {
           "_type": "UMLAssociation",
-          "_id": "5580f8f68540012b730196bc",
+          "_id": "92ce21de67f819a49dc9d5ee",
           "_parent": {
             "$ref": "fe536a65f0ad44188f85b7"
           },
           "end1": {
             "_type": "UMLAssociationEnd",
-            "_id": "fc5fa23a434a1474078bfedf",
-            "reference": {
-              "$ref": "c5a0a2561caf54d0cb24e4f4"
-            },
+            "_id": "0ef6dd5ab666d21623c5c6b8",
             "_parent": {
-              "$ref": "5580f8f68540012b730196bc"
+              "$ref": "92ce21de67f819a49dc9d5ee"
+            },
+            "reference": {
+              "$ref": "d383c8879548c49bdaf6a049"
             }
           },
           "end2": {
             "_type": "UMLAssociationEnd",
-            "_id": "d2765598d47044c0b7ed171e",
-            "reference": {
-              "$ref": "44c54e7af74694ac760f0639"
-            },
+            "_id": "f56db7d680512286e437b5e5",
             "_parent": {
-              "$ref": "5580f8f68540012b730196bc"
+              "$ref": "92ce21de67f819a49dc9d5ee"
+            },
+            "reference": {
+              "$ref": "d748410ff920e80a77f1c687"
             }
           }
         }
