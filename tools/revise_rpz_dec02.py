@@ -312,6 +312,8 @@ for p in doc.paragraphs:
   if p._p is not anchor:p.paragraph_format.page_break_before=False;p.paragraph_format.keep_with_next=False
   for br in p._p.xpath('.//w:br[@w:type="page"]'):br.getparent().remove(br)
  if app_cover and not p.text.strip():p.paragraph_format.line_spacing=Pt(7)
+ if app_cover and p.text.strip().startswith('Листов '):
+  p.clear();p.add_run('Листов 6')
 for t in doc.tables:
  if t.cell(0,0).text.startswith(('Поле','Объект','№')):continue
  for row in t.rows:
@@ -337,6 +339,7 @@ for t in doc.tables:
    for c,w in zip(row.cells,widths):c.width=Cm(w)
  if is_api or is_main:
   for ri,row in enumerate(t.rows):
+   row.height=Cm(.8)
    for c in row.cells:
     for p in c.paragraphs:
      p.paragraph_format.first_line_indent=0;p.paragraph_format.left_indent=0;p.paragraph_format.right_indent=0;p.paragraph_format.line_spacing=1;p.paragraph_format.tab_stops.clear_all()
